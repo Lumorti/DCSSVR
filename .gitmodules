@@ -1,0 +1,8 @@
+[submodule "third_party/crawl"]
+	path = third_party/crawl
+	url = https://github.com/crawl/crawl
+	shallow = true
+[submodule "third_party/StereoKit"]
+	path = third_party/StereoKit
+	url = https://github.com/StereoKit/StereoKit
+	shallow = true
